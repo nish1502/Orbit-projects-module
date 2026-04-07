@@ -5,13 +5,12 @@ export const PROJECTS = [
     description: 'Migrating legacy infrastructure to the new distributed ledger system for enhanced security and scalability.',
     department: 'ENGINEERING',
     status: 'ACTIVE',
-    owner: {
-      name: 'Marcus Chen',
-      avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop'
-    },
+    owner: { name: 'Marcus Chen' },
     progress: 72,
     taskCount: 24,
     overdueCount: 0,
+    startDate: '2024-03-01',
+    endDate: '2024-05-15',
     lastUpdated: 'Updated 2 hours ago',
     objective: 'Migrate 100% of core services by Q3',
     completion_rate: 68,
@@ -25,6 +24,15 @@ export const PROJECTS = [
     meetings: [
       { id: 1, title: 'Sync: Palette Review', time: 'Tomorrow, 10:00 AM', participants: 4 },
       { id: 2, title: 'Workshop: Type Scale', time: 'Friday, 2:30 PM', participants: 6 }
+    ],
+    members: [
+      { id: 1, name: 'Marcus Chen', role: 'Manager', department: 'ENGINEERING' },
+      { id: 2, name: 'Elena Rodriguez', role: 'Contributor', department: 'ENGINEERING' },
+      { id: 3, name: 'David Wilson', role: 'Contributor', department: 'PRODUCT' }
+    ],
+    documents: [
+      { id: 1, name: 'System Architecture v2', type: 'PDF', uploadedBy: 'Marcus Chen', date: '2024-03-10' },
+      { id: 2, name: 'Migration Checklist', type: 'Sheet', uploadedBy: 'Elena Rodriguez', date: '2024-03-12' }
     ]
   },
   {
@@ -33,13 +41,12 @@ export const PROJECTS = [
     description: 'Coordinating multi-channel marketing campaigns across EMEA and APAC regions for our flagship product.',
     department: 'MARKETING',
     status: 'AT_RISK',
-    owner: {
-      name: 'Sarah Jenkins',
-      avatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop'
-    },
+    owner: { name: 'Sarah Jenkins' },
     progress: 45,
     taskCount: 18,
     overdueCount: 5,
+    startDate: '2024-02-15',
+    endDate: '2024-04-10',
     lastUpdated: 'Updated 4 hours ago',
     objective: 'Achieve 1M+ reach across all channels',
     completion_rate: 42,
@@ -47,11 +54,17 @@ export const PROJECTS = [
     spillover_tasks: 3,
     goals: [
       { id: 1, text: 'Press Kit V1', completed: true },
-      { id: 2, text: 'Influencer Outreach', completed: false },
-      { id: 3, text: 'Ad Spend Allocation', completed: false }
+      { id: 2, text: 'Influencer Outreach', completed: false }
     ],
     meetings: [
       { id: 3, title: 'PR Sync', time: 'Today, 4:00 PM', participants: 8 }
+    ],
+    members: [
+      { id: 4, name: 'Sarah Jenkins', role: 'Manager', department: 'MARKETING' },
+      { id: 5, name: 'Thomas Wright', role: 'Contributor', department: 'OPERATIONS' }
+    ],
+    documents: [
+      { id: 3, name: 'Marketing Strategy', type: 'Doc', uploadedBy: 'Sarah Jenkins', date: '2024-02-20' }
     ]
   },
   {
@@ -60,65 +73,21 @@ export const PROJECTS = [
     description: 'Complete UI overhaul of the iOS and Android applications following the new design language guidelines.',
     department: 'PRODUCT',
     status: 'COMPLETED',
-    owner: {
-      name: 'David Wilson',
-      avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop'
-    },
+    owner: { name: 'David Wilson' },
     progress: 100,
     taskCount: 42,
     overdueCount: 0,
+    startDate: '2024-01-10',
+    endDate: '2024-03-30',
     lastUpdated: 'Updated 1 day ago',
     objective: 'Release to App Store by July 15',
     completion_rate: 100,
     blocked_tasks: 0,
     spillover_tasks: 0,
-    goals: [
-      { id: 1, text: 'Figma Review', completed: true },
-      { id: 2, text: 'Style Guide Final', completed: true }
-    ],
-    meetings: []
-  },
-  {
-    id: 4,
-    name: 'Data Privacy Shield',
-    description: 'Implementing advanced encryption layers and GDPR compliance tracking across all customer-facing platforms.',
-    department: 'ENGINEERING',
-    status: 'ACTIVE',
-    owner: {
-      name: 'Elena Rodriguez',
-      avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop'
-    },
-    progress: 30,
-    taskCount: 12,
-    overdueCount: 0,
-    lastUpdated: 'Updated 5 hours ago',
-    objective: '100% compliance by year end',
-    completion_rate: 30,
-    blocked_tasks: 1,
-    spillover_tasks: 0,
     goals: [],
-    meetings: []
-  },
-  {
-    id: 5,
-    name: 'Office Relocation',
-    description: 'Managing the logistics and setup for the new HQ building in downtown, including network infra and seating.',
-    department: 'OPERATIONS',
-    status: 'AT_RISK',
-    owner: {
-      name: 'Thomas Wright',
-      avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop'
-    },
-    progress: 15,
-    taskCount: 56,
-    overdueCount: 12,
-    lastUpdated: 'Updated 8 hours ago',
-    objective: 'Move team by August 1st',
-    completion_rate: 15,
-    blocked_tasks: 8,
-    spillover_tasks: 10,
-    goals: [],
-    meetings: []
+    meetings: [],
+    members: [],
+    documents: []
   }
 ];
 
@@ -126,21 +95,15 @@ export const TASKS = {
   1: [
     { id: 101, title: 'Finalize Tonal Palette', priority: 'HIGH', dueDate: 'Oct 12', status: 'COMPLETED' },
     { id: 102, title: 'Audit Legacy UI Borders', priority: 'MEDIUM', dueDate: 'Oct 15', status: 'ONGOING' },
-    { id: 103, title: 'Define North Star Strategy', priority: 'MEDIUM', dueDate: 'Oct 20', status: 'ONGOING' },
-    { id: 104, title: 'API Documentation', priority: 'LOW', dueDate: 'Oct 25', status: 'ONGOING' }
-  ],
-  2: [
-    { id: 201, title: 'Finalize PR Strategy', priority: 'HIGH', dueDate: 'Oct 5', status: 'OVERDUE' },
-    { id: 202, title: 'Influencer Briefing', priority: 'MEDIUM', dueDate: 'Oct 10', status: 'ONGOING' }
+    { id: 103, title: 'Define North Star Strategy', priority: 'MEDIUM', dueDate: 'Oct 20', status: 'ONGOING' }
   ]
 };
 
-export const DEPARTMENTS = ['ENGINEERING', 'MARKETING', 'PRODUCT', 'OPERATIONS', 'SALES', 'HR'];
-export const STATUSES = ['ACTIVE', 'AT_RISK', 'COMPLETED'];
+export const DEPARTMENTS = ['ENGINEERING', 'MARKETING', 'PRODUCT', 'OPERATIONS', 'SALES'];
 export const USERS = [
-  { name: 'Marcus Chen', avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop' },
-  { name: 'Sarah Jenkins', avatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop' },
-  { name: 'David Wilson', avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop' },
-  { name: 'Elena Rodriguez', avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop' },
-  { name: 'Thomas Wright', avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop' }
+  { name: 'Marcus Chen', department: 'ENGINEERING' },
+  { name: 'Sarah Jenkins', department: 'MARKETING' },
+  { name: 'David Wilson', department: 'PRODUCT' },
+  { name: 'Elena Rodriguez', department: 'ENGINEERING' },
+  { name: 'Thomas Wright', department: 'OPERATIONS' }
 ];

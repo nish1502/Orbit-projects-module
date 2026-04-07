@@ -23,13 +23,17 @@ function App() {
       progress: 0,
       taskCount: 0,
       overdueCount: 0,
+      startDate: newProjectData.startDate || new Date().toISOString().split('T')[0],
+      endDate: newProjectData.endDate || new Date(Date.now() + 30 * 24 * 60 * 60 * 1000).toISOString().split('T')[0],
       lastUpdated: 'Just now',
       objective: newProjectData.objective || 'Not set',
       completion_rate: 0,
       blocked_tasks: 0,
       spillover_tasks: 0,
       goals: [],
-      meetings: []
+      meetings: [],
+      members: [{ name: owner.name, role: 'Manager', department: newProjectData.department }],
+      documents: []
     };
     setProjects([newProject, ...projects]);
   };
